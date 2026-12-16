@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**ibnsheikhcybernet/ibnsheikhcybernet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ibnsheikh 👋
 
-Here are some ideas to get you started:
+### Aspiring Network Security Professional 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a cybersecurity student passionate about computer networking, network security, and protecting digital infrastructure.
+
+## 🎯 About Me
+- 📖 Arabic Student
+- 💼 Entrepreneur
+- 🔐 Cybersecurity Student
+- 🌐 Interested in Network Security
+- 📚 Always learning and improving my technical skills.
+
+## 💻 Currently Learning
+- Computer Networking
+- Network Security
+- Linux Fundamentals
+- Wireshark
+- Network Traffic Analysis
+
+## 🛠️ Tools I'm Exploring
+- Wireshark
+- Cisco Packet Tracer
+- Linux
+- VMware
+
+## 🚀 My Goals
+To develop practical network security skills, build real-world projects, and grow into a skilled Network Security Professional.
+
+## 🤝 Connect With Me
+GitHub: https://github.com/ibnsheikhcybernet
+
+---
+
+*"Learning today, securing tomorrow."*
